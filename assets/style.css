@@ -1,0 +1,56 @@
+/* BODY */
+body {
+    background-color: #fff8f0;
+}
+
+/* NAVBAR */
+.pastel-nav {
+    background-color: #ffd6c9;
+}
+
+/* HERO */
+.hero {
+    height: 50vh;
+    background-color: #ffe5ec;
+}
+
+/* BUTTON */
+.pastel-btn {
+    background-color: #ffb5a7;
+    border: none;
+    padding: 10px 20px; /* padding (box model) */
+    border-radius: 10px;
+    color: white;
+}
+
+/* HOVER BUTTON */
+.pastel-btn:hover {
+    background-color: #e5989b;
+}
+
+/* CARD */
+.cookie-card {
+    border: 2px solid #fcd5ce;
+    border-radius: 15px;
+    padding: 8px;
+    background-color: #fff1e6;
+    transition: 0.3s;
+}
+
+/* HOVER CARD */
+.cookie-card:hover {
+    transform: scale(1.05);
+}
+
+/* FOOTER */
+.pastel-footer {
+    background-color: #ffd6c9;
+    margin-top: 30px; /* margin */
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .hero {
+        height: 40vh;
+    }
+}
